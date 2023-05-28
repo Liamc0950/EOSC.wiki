@@ -10,6 +10,6 @@ Returns the current level of a given channel.
 ## Syntax
 getChannelLevel(float channel);
 ### Parameters
-channel	(float, int)	array to append
+channel	(float, int)	channel to fetch level data 
 ### Return
 float	
