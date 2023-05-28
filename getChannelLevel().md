@@ -5,7 +5,7 @@ Returns the current level of a given channel.
 
 ## Example
 
-``float channelLevel = getChannelLevel(1);
+`float channelLevel = getChannelLevel(1);`
 
 ## Syntax
 getChannelLevel(float channel);
